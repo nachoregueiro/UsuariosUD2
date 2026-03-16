@@ -1,0 +1,90 @@
+numero1 = 10
+numero2 = 8
+print(numero1 + numero2)
+
+nombre = input("Introduce tu nombre")
+print(f"bienvenido {nombre}!")
+
+numero1 = int(input("introduce un número:"))
+print(f"numero {numero1 * 2}")
+
+sueldo = float(input("Introduce el sueldo:"))
+if sueldo >= 1000:
+    print("El sueldo es mayor")
+else:
+    print("El sueldo es menor")
+
+sueldo = float(input("Introduce el sueldo:"))
+if sueldo >= 1000 or sueldo <= 2000:
+    print("El sueldo está entre ambos")
+else:
+    print("El sueldo no está entre ambos")
+
+nombre = input("INtroduce nombre:")
+if nombre.find("A"):
+    print("contiene a")
+
+numero = int(input("introduce numero"))
+if numero % 2 == 0:
+    print("Número par")
+else:
+    print("Número impar")
+
+contraseña = "PYTHON123"
+contraseña_usuario = input("Cual es la contraseña")
+if contraseña != contraseña_usuario:
+    print("es distinta")
+else:
+    print("igual")
+
+nombre = input("Introduce nombre:")
+primer_apellido = input("Introduce apellido1:")
+segundo_apellido = input("Introduce segundo apellido")
+print(nombre + " " + primer_apellido + " " + segundo_apellido)
+print(len(nombre + " " + primer_apellido + " " + segundo_apellido))
+
+frase = input("Introduce una frase")
+frase = frase.lower()
+
+ocurrencias = (
+    +frase.count("a")
+    + frase.count("e")
+    + frase.count("i")
+    + frase.count("o")
+    + frase.count("u")
+)
+print("El número de vocales es:" + ocurrencias)
+
+precio = float(input("introduce precio producto"))
+
+precio *= 1.21
+print(f"precio final {precio:.2f}€.")
+
+
+peso = float(input("peso"))
+estatura = int(input("Introduce estatura:"))
+IMC = peso / ((estatura / 100) ** 2)
+print(IMC)
+
+frase = input("introduce una frase:")
+frase.strip().lower().capitalize()
+
+email = input("Introduce gmail:")
+print("pertenece a gmail:" + email.endswith("@gmail.com"))
+
+print(frase.replace("a", "@").replace("o", "0"))
+
+nombre = input("Introduce nombre:")
+primer_apellido = input("Introduce apellido:")
+segundo_apellido = input("Introduce segundo apellido")
+
+usuario = nombre[:3] + "_" + primer_apellido[0] + segundo_apellido[0] + str(len(nombre))
+print(usuario)
+
+palabra = input("introduce una palabra:")
+
+print(palabra.lower().startswith(("a", "e", "i", "o", "u")))
+
+email = input("Introduce un email:")
+
+print(email.split("@")[-1])

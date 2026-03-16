@@ -1,0 +1,243 @@
+lista = ["pan", "leite", "ovos"]
+print(lista)
+
+lista.append("arroz")
+print(lista)
+
+lista.insert(0, "auga")
+print(lista)
+
+lista.remove("ovos")
+print(lista)
+
+print(lista.index("leite") + 1)
+
+
+lista = [2.5, 1.25, 3.25, 4.75, 5.1, 5.6, 5.9, 6.4, 7.2, 8.9]
+
+print(lista[:3])
+
+print(lista[-3])
+
+posicion_lista = len(lista) // 2
+lista.insert(posicion_lista, 8.5)
+print(lista)
+
+print(len(lista))
+
+print(lista.pop(-1))
+
+lista.sort()
+print("Nota más baja:", lista[0])
+print("Nota más alta:", lista[-1])
+print(max(lista))
+print(min(lista))
+
+frase = input("Introduce una frase:")
+palabras = frase.split()
+print(len(palabras))
+
+print(palabras[0])
+print(palabras[-1])
+
+palabras[1] = "PYTHON"
+print(palabras)
+
+mensaje = " ".join(palabras)
+mensaje += "."
+print(mensaje)
+
+
+palabra = input("Introduce una frase")
+
+letras = list(palabra)
+
+letras_ordenadas = list(reversed(letras))
+
+print(letras_ordenadas)
+
+
+inscritos = ["Paco", "Fernando", "Lucia", "Pedro", "Marta"]
+
+inscritos.extend(["Juan", "Pedro", "Sofia"])
+print(inscritos)
+
+print(inscritos.count("Pedro"))
+
+inscritos.remove("Pedro")
+print(inscritos)
+
+print(inscritos[2:-2])
+
+inscritos.sort()
+print(inscritos)
+
+
+inscritos = ["Ana", "Marta", "Carlos"], ["Luis"]
+print(inscritos)
+
+inscritos[0].append("Jose")
+print(inscritos)
+
+inscritos[0][3] = "José"
+print(inscritos)
+
+inscritos[0].remove("Marta")
+print(inscritos)
+
+inscritos[1].append("Marta")
+print(inscritos)
+
+print(len(inscritos[0]))
+print(len(inscritos[1]))
+
+
+listaNumeros = list(range(1, 21))
+
+listaNumeros[2] = 99
+listaNumeros[8] = 99
+
+print(listaNumeros)
+
+listaNumeros.sort()
+listaNumeros.reverse()
+
+print(listaNumeros)
+
+print(listaNumeros[4:10])
+
+listaNumeros.pop(11)
+print(listaNumeros)
+
+
+correcto = (True, False, False, True, False)
+correcto1 = correcto.count(True)
+print(correcto1)
+
+correcto2 = correcto.index(False)
+print(correcto2)
+
+correcto3 = correcto[-2]
+print(correcto3)
+
+
+nombreidade = [("Javier", 18), ("Paco", 12), ("Rodions", 13), ("Alba", 14)]
+
+nombre = input("Introduce nombre usuario:")
+edad = int(input("Introduce edad:"))
+
+
+datosUsuario = (nombre, edad)
+nombreidade.append(datosUsuario)
+print(nombreidade)
+
+
+longitudNombre = len(nombreidade) // 2
+print(longitudNombre)
+
+print(nombreidade[longitudNombre])
+
+
+def obtenerEdad(nombreIdade):
+    return nombreIdade[1]
+
+
+nombreidade.sort(key=obtenerEdad, reverse=True)
+print(nombreidade)
+
+cidades = [
+    ("A Coruña", 12, True),
+    ("Lugo", 15, True),
+    ("Ourense", 14, False),
+    ("Pontevedra", 18, False),
+]
+
+numeroMedioHabitantes = cidades[0][1] + cidades[1][1] + cidades[2][1] + cidades[3][1]
+mediaHabitantes = numeroMedioHabitantes / len(cidades)
+print(mediaHabitantes)
+
+sumaHabitantes = 0
+for ciudad in cidades:
+    sumaHabitantes += cidades[0][1]
+mediaHabitantes = numeroMedioHabitantes / len(cidades)
+print(mediaHabitantes)
+
+numeroCiudadPlaya = cidades[0][2] + cidades[1][2] + cidades[2][2] + cidades[3][2]
+print(numeroCiudadPlaya)
+
+
+reservasNombre = ["Alvaro", "Sonia", "Lucia", "Pedro", "Marta"]
+reservasWhatsapp = ["Alvaro", "Alex", "Marta"]
+
+reservasAmbas = reservasNombre + reservasWhatsapp
+reservasUnicas = list(set(reservasAmbas))
+
+print(reservasAmbas)
+
+
+frase = input("Introduce una frase:")
+palabras = frase.split()
+palabras1 = list(set(palabras))
+print(len(palabras1))
+existe_python = "PYTHON" in palabras1
+print(palabras1 == existe_python)
+
+
+datos ={
+    "Ordenador": 12,
+    "Smartphone":20,
+    "Tablet": 5,
+    "Auriculares": 32
+}
+
+datos["Ordenador"] +=10
+print(datos.get("Ordenador"))
+
+datos["Auriculares"] -=6
+print(datos.get("Auriculares"))
+
+datos["Monitores"] = 12
+print(datos.get("Monitores"))
+
+datos.pop("Tablet")
+print(datos)
+
+equipos = {
+    "Madrid FC": ["Jugador1", "Jugador2", "Jugador3"],
+    "Barcelona FC": ["Jugador4", "Jugador5"],
+    "Valencia FC": ["Jugador6", "Jugador7", "Jugador8", "Jugador9"]
+}
+equipos["Sevilla FC"] = ["Jugador10", "Jugador11", "Jugador12"]
+print(equipos)
+
+equipos["Valencia FC"].remove("Jugador8")
+print(equipos)
+equipos["Barcelona FC"].append("Jugador8")
+print(equipos)
+
+equipos.pop("Madrid FC")
+
+equipos["Valencia FC"]
+print(equipos)
+
+print(equipos.keys())
+
+print(len(equipos["Barcelona FC"]))
+
+frutas = {
+    "pera": 0.65,
+    "kiwi": 1.05,
+    "mandarina": 1.10
+}
+
+nombreFruta =input( "Introduce precio:")
+precio_fruta = float(input("Introduce precio:"))
+frutas[nombreFruta] = precio_fruta
+print(frutas)
+
+precio_compra = 2* frutas["pera"]+ frutas["kiwi"]
+print(precio_compra)
+
+precio_compra = frutas["mandarina"] *0.5
+print(precio_compra)
+

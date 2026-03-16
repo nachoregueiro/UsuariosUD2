@@ -1,0 +1,31 @@
+from faker import Faker
+import random
+
+fake = Faker()
+
+# Diccionario
+diccionarioDatos = {}
+
+# Crear 15 usuarios
+for codigo in range(1, 16):
+
+    diccionarioDatos[codigo] = {
+        "nombre": fake.name(),
+        "direccion": fake.address(),
+        "correo": fake.email(),
+        "telefono": fake.phone_number()
+    }
+
+# Mostrar todos los usuarios
+for codigo, datos in diccionarioDatos.items():
+    print("Código:", codigo)
+    print("Nombre:", datos["nombre"])
+    print("Dirección:", datos["direccion"])
+    print("Correo:", datos["correo"])
+    print("Teléfono:", datos["telefono"])
+    print("---------------------------")
+
+# Seleccionar usuario aleatorio
+codigo_aleatorio = random.randint(1, 15)
+
+print("O usuario chamado", diccionarioDatos[codigo_aleatorio]["nombre"], "foi o afortunado!")
